@@ -1,0 +1,26 @@
+[
+    {
+        "id" : 1,
+        "username" : "Krati Agarwal",
+        "email" : "kratiagarwal7812@gmail.com",
+        "password" : "ABES7812"
+    },
+    {
+        "id" : 2,
+        "username" : "Hemang Agarwal",
+        "email" : "hemangagarwal233@gmail.com",
+        "password" : "ABC123"
+    },
+    {
+        "id" : 3,
+        "username" : "Divyanshi Agarwal",
+        "email" : "divya567djh@gmail.com",
+        "password" : "2013div"
+    },
+    {
+        "id" : 4,
+        "username" : "Satwik Mam",
+        "email" : "satwik_abes@gmail.com",
+        "password" : "abes_CSE2026"
+    }
+]

@@ -5,6 +5,9 @@ import './App.css'
 
 function App() {
   const[search, setSearch]= useState("");
+  const[username, setusername] = useState("");
+  const[email, setEmail]= useState("");
+  const[pass, setPass]= useState("");
 
   const documents= [
     {
@@ -24,10 +27,15 @@ function App() {
       file:"http://localhost:5000/Files/Iteration and Loop Questions.pdf"
     }
   ];
+
+  const addStudent =()=>{
+    
+  }
   
   return (
     <>
       <h1> Notes Portal App  </h1>
+      <button> LogIn </button>
       <input type="text" placeholder='enter the notes heading' value={search} onChange={(e)=> setSearch(e.target.value)}/>
 
       {documents.filter((file)=>
