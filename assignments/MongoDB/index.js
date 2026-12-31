@@ -1,6 +1,4 @@
 import {MongoClient} from "mongodb"  // mongoclient is a class
-
-const url="mongodb+srv://kratiagarwal7812_db_user:YK47Oxfw6WARSrdM@cluster0.xmionm3.mongodb.net"
 const client= new MongoClient(url)
 
 const dbName= "StudentDB"
